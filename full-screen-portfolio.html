@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Full Screen Portfolio</title>
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+  <body class="h-screen">
+    <div
+      class="h-full grid grid-cols-1 lg:grid-cols-[1fr_0.7fr_0.7fr] lg:min-h-0"
+    >
+      <div
+        class="grid grid-rows-[auto_1fr_auto] min-h-dvh lg:min-h-0 h-full px-8 py-8 sm:px-10 md:px-12 lg:px-16 bg-neutral-950/80 text-white/70"
+      >
+        <div>
+          <ul
+            class="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm sm:text-base"
+          >
+            <li>Home</li>
+            <li>Portfolio</li>
+            <li>Contact</li>
+          </ul>
+        </div>
+        <div class="lg:pr-16 space-y-8 my-8 lg:my-0 place-content-center">
+          <h1 class="text-5xl font-black text-white">Mooony</h1>
+          <p class="text-lg tracking-wider">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Natus quia
+            quo deleniti iste minus totam earum provident praesentium molestias.
+            Facere minus illo ex iste cumque quia sapiente, quaerat et qui.
+          </p>
+        </div>
+        <div class="my-4 lg:my-0">
+          <p class="text-lg tracking-wide">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit,
+            eligendi.
+          </p>
+        </div>
+      </div>
+      <div
+        class="h-full grid grid-rows-4 lg:min-h-0 bg-lime-50/20 text-black/60"
+      >
+        <div class="row-span-3">
+          <img
+            src="https://plus.unsplash.com/premium_photo-1728039267238-6c5d122a0080?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt=""
+            class="w-full h-full object-cover"
+          />
+        </div>
+        <div class="row-span-1 p-8 flex flex-col justify-center space-y-4">
+          <h2 class="text-3xl font-bold text-black">About Me</h2>
+          <p class="text-lg tracking-wider">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugit,
+            ullam?
+          </p>
+        </div>
+      </div>
+      <div
+        class="h-full grid grid-rows-4 lg:min-h-0 bg-lime-50/20 text-black/60"
+      >
+        <div
+          class="row-start-4 lg:row-start-1 p-8 flex flex-col justify-center space-y-4"
+        >
+          <h2 class="text-3xl font-bold text-black">Photography</h2>
+          <p class="text-lg tracking-wider">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore,
+            animi.
+          </p>
+        </div>
+        <div class="row-start-1 lg:row-start-2 row-span-3">
+          <img
+            src="https://images.unsplash.com/photo-1631186624686-f8eedc68a982?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt=""
+            class="w-full h-full object-cover"
+          />
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
